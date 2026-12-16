@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gosiawe.github.io/gosiawe-website/sitemap.xml
